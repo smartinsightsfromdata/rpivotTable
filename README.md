@@ -55,7 +55,7 @@ If you want to include it as part of your `dplyr` / `magrittr` pipeline, you can
 ```R
 library(dplyr)
 iris %>%
-  tbl_df() %>%
+  as_tibble() %>%
   filter( Sepal.Width > 3 ) %>%
   rpivotTable()
 ```
